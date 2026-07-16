@@ -173,35 +173,38 @@ header{
  
 /* !CATEGORY */
 #category {
-  height: 400px;
-  display: flex;
-  flex-direction: column;
-  padding: 0 15rem;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 calc((100vw - 1000px) / 2);
+    box-sizing: border-box;
 }
+
 #category-title {
-  border: 1px solid red;
-  flex-basis: 15%;
-  padding: 0px 1rem;
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
+    flex-basis: 15%;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 #category-items {
-  flex-basis: 85%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  align-items: center;
+    flex-basis: 85%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
 }
+
 .category-card {
-  height: 7rem;
-  width: 7rem;
-  border: 2px solid red;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-evenly;
-  align-items: center;
+    height: 7rem;
+    width: 12.5%;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 .category-img {
