@@ -25,7 +25,7 @@ let fetchCategories = async () => {
   categories.forEach((category) => {
     categoryItems.innerHTML += `
      <div class="category-card">
-        <div class="category-img">🤍</div>
+        <div class="category-img">🖤</div>
         <p class="category-name">${category.name}</p>
       </div> 
     `
