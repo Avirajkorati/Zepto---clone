@@ -15,3 +15,20 @@ userLocation.addEventListener("click", () =>{
         fetchingArea()
     })
 })
+
+//! Fetching Categories
+let fetchCategories = async () => {
+  let response = await fetch("https://dummyjson.com/products/categories")
+  let categories = await response.json()
+  console.log(categories)
+  let categoryItems = document.getElementById("category-items")
+  categories.forEach((category) => {
+    categoryItems.innerHTML += `
+     <div class="category-card">
+        <div class="category-img">🤍</div>
+        <p class="category-name">${category.name}</p>
+      </div> 
+    `
+  })
+}
+fetchCategories()
